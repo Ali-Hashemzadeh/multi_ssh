@@ -1,0 +1,38 @@
+{
+  "Group1": {
+    "host": "srv.datees.net",
+    "port": 1948,
+    "rsa_key": "-----BEGIN OPENSSH PRIVATE KEY-----\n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\nVpDErWPv3T8AAAAHU2FlZWQuRwECAwQ=\n-----END OPENSSH PRIVATE KEY-----\n",
+    "users": [
+      "hamsandemodatees",
+      "moshaverehdemo",
+      "araspsy",
+      "rahasapsy",
+      "forsatcl",
+      "ghararcenter",
+      "movafaqclinic",
+      "najiyar",
+      "nedayedarun",
+      "royayno",
+      "tahavolc",
+      "xnmgba2akd1ibm",
+      "zendegishad",
+      "zindegi",
+      "khoshbak",
+      "roshdplu",
+      "bitamosh",
+      "fatimahm",
+      "energymosbatpsy",
+      "azsaberi",
+      "bamdadps",
+      "hiwarava",
+      "dharmacl",
+      "acteamco",
+      "rahavard"
+    ],
+    "commands": [
+      "cd hamsan && git pull",
+      "php artisan migrate"
+    ]
+  }
+}
